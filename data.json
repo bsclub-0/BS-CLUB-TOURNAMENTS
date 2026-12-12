@@ -4,7 +4,7 @@
  "start": "2026-12-12T21:39",
  "ciTime": "2026-12-12T19:39",
  "ciOpen": true,
- "mode": "s",
+ "mode": "t",
  "players": [
   {
    "id": 16,
@@ -14,10 +14,108 @@
    "m": null
   }
  ],
- "teams": [],
+ "teams": [
+  {
+   "id": 17,
+   "n": "Zenix",
+   "t": "#Dbsjsn",
+   "c": true,
+   "m": [
+    {
+     "n": "Zero",
+     "t": "Dbsjsn"
+    },
+    {
+     "n": "Zenix",
+     "t": "Djhshs"
+    },
+    {
+     "n": "Phoenix",
+     "t": "Hshsbsbb"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "n": "Shjshs",
+   "t": "#Jdhsjsb",
+   "c": true,
+   "m": [
+    {
+     "n": "Ishsieb",
+     "t": "Jdhsjsb"
+    },
+    {
+     "n": "Jwjwb",
+     "t": "Iejeje"
+    },
+    {
+     "n": "Iwjwj",
+     "t": "Jshsjs"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "n": "Suushebeb",
+   "t": "#Hehsheh",
+   "c": true,
+   "m": [
+    {
+     "n": "Hehsheb",
+     "t": "Hehsheh"
+    },
+    {
+     "n": "Hshsbsb",
+     "t": "Jdhsje"
+    },
+    {
+     "n": "Hwehhe",
+     "t": "Dhehhe"
+    }
+   ]
+  }
+ ],
  "rounds": null,
- "trounds": null,
- "nid": 17,
+ "trounds": [
+  [
+   [
+    18,
+    19,
+    0,
+    [
+     "Brawl Ball: Triple Dribble",
+     "Bounty: Alchemy",
+     "Heist: Safe Zone"
+    ]
+   ]
+  ],
+  [
+   [
+    17,
+    19,
+    2,
+    [
+     "Bounty: Shooting Star",
+     "Brawl Ball: Grass Knot",
+     "Gem Grab: Deathcap Trap"
+    ]
+   ]
+  ],
+  [
+   [
+    17,
+    18,
+    1,
+    [
+     "Brawl Ball: Sneaky Fields",
+     "Hot Zone: Open Zone",
+     "Bounty: No Excuses"
+    ]
+   ]
+  ]
+ ],
+ "nid": 20,
  "seen": [
   "-P5ogy65wD4MBf-_JjK2",
   "-P5oh41X-M3J2smndPw1",
@@ -30,6 +128,80 @@
   "-P8e_4fz1ujSPTlH-Y6u",
   "-P8e_7dUYnF2-dkdhvub",
   "-P8e_e3jJjY7-ZyYPLDx",
-  "-P8eliMiMQYV08BzNyqV"
- ]
+  "-P8eliMiMQYV08BzNyqV",
+  "-P8evte8H8exFa5CDpax",
+  "-P8evwf13Kpar43lfPd2",
+  "-P8ew7UWAURrZobjZLD9"
+ ],
+ "pool": {
+  "Bounty": {
+   "on": true,
+   "maps": [
+    "Alchemy",
+    "Dry Season",
+    "Hideout",
+    "Layer Cake",
+    "No Excuses",
+    "Shooting Star"
+   ]
+  },
+  "Brawl Ball": {
+   "on": true,
+   "maps": [
+    "Beach Ball",
+    "Center Stage",
+    "Grass Knot",
+    "Pinball Dreams",
+    "Pinhole Punt",
+    "Pump It Up",
+    "Sneaky Fields",
+    "Super Beach",
+    "Triple Dribble"
+   ]
+  },
+  "Gem Grab": {
+   "on": true,
+   "maps": [
+    "Crystal Arcade",
+    "Deathcap Trap",
+    "Double Swoosh",
+    "Gem Fort",
+    "Hard Rock Mine",
+    "Let Me Dance",
+    "Open Space",
+    "Snake Pit",
+    "Undermine"
+   ]
+  },
+  "Heist": {
+   "on": true,
+   "maps": [
+    "Bridge Too Far",
+    "Hot Potato",
+    "Kaboom Canyon",
+    "Pit Stop",
+    "Safe Zone"
+   ]
+  },
+  "Hot Zone": {
+   "on": true,
+   "maps": [
+    "Dueling Beetles",
+    "Open Business",
+    "Open Zone",
+    "Ring of Fire"
+   ]
+  },
+  "Knockout": {
+   "on": true,
+   "maps": [
+    "Belle's Rock",
+    "Flaring Phoenix",
+    "Goldarm Gulch",
+    "New Horizons",
+    "New Perspective",
+    "Out in the Open"
+   ]
+  }
+ }
 }
