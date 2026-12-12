@@ -38,72 +38,27 @@
  "pool": {
   "Bounty": {
    "on": true,
-   "maps": [
-    "Alchemy",
-    "Dry Season",
-    "Hideout",
-    "Layer Cake",
-    "No Excuses",
-    "Shooting Star"
-   ]
+   "maps": []
   },
   "Brawl Ball": {
    "on": true,
-   "maps": [
-    "Beach Ball",
-    "Center Stage",
-    "Grass Knot",
-    "Pinball Dreams",
-    "Pinhole Punt",
-    "Pump It Up",
-    "Sneaky Fields",
-    "Super Beach",
-    "Triple Dribble"
-   ]
+   "maps": []
   },
   "Gem Grab": {
    "on": true,
-   "maps": [
-    "Crystal Arcade",
-    "Deathcap Trap",
-    "Double Swoosh",
-    "Gem Fort",
-    "Hard Rock Mine",
-    "Let Me Dance",
-    "Open Space",
-    "Snake Pit",
-    "Undermine"
-   ]
+   "maps": []
   },
   "Heist": {
    "on": true,
-   "maps": [
-    "Bridge Too Far",
-    "Hot Potato",
-    "Kaboom Canyon",
-    "Pit Stop",
-    "Safe Zone"
-   ]
+   "maps": []
   },
   "Hot Zone": {
    "on": true,
-   "maps": [
-    "Dueling Beetles",
-    "Open Business",
-    "Open Zone",
-    "Ring of Fire"
-   ]
+   "maps": []
   },
   "Knockout": {
    "on": true,
-   "maps": [
-    "Belle's Rock",
-    "Flaring Phoenix",
-    "Goldarm Gulch",
-    "New Horizons",
-    "New Perspective",
-    "Out in the Open"
-   ]
+   "maps": []
   }
  }
 }
