@@ -3,7 +3,7 @@
  "prize": "Brawl Pass",
  "start": "2026-12-12T21:39",
  "ciTime": "2026-12-12T19:39",
- "ciOpen": false,
+ "ciOpen": true,
  "mode": "s",
  "players": [
   {
