@@ -5,29 +5,7 @@
  "ciTime": "2026-12-12T19:39",
  "ciOpen": true,
  "mode": "s",
- "players": [
-  {
-   "id": 13,
-   "n": "Zero",
-   "t": "#GCR08YVCG",
-   "c": true,
-   "m": null
-  },
-  {
-   "id": 14,
-   "n": "Raze lelouch",
-   "t": "#2LLYR8RYRC",
-   "c": true,
-   "m": null
-  },
-  {
-   "id": 15,
-   "n": "Raze lelouch",
-   "t": "#$2LLYR8RYRC",
-   "c": true,
-   "m": null
-  }
- ],
+ "players": [],
  "teams": [],
  "rounds": null,
  "trounds": null,
