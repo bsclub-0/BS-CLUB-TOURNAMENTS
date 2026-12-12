@@ -10,21 +10,21 @@
    "id": 13,
    "n": "Zero",
    "t": "#GCR08YVCG",
-   "c": false,
+   "c": true,
    "m": null
   },
   {
    "id": 14,
    "n": "Raze lelouch",
    "t": "#2LLYR8RYRC",
-   "c": false,
+   "c": true,
    "m": null
   },
   {
    "id": 15,
    "n": "Raze lelouch",
    "t": "#$2LLYR8RYRC",
-   "c": false,
+   "c": true,
    "m": null
   }
  ],
@@ -42,6 +42,7 @@
   "-P8eZroRUWhcRlZCmPEa",
   "-P8e_24hE9DLfdApCOvX",
   "-P8e_4fz1ujSPTlH-Y6u",
-  "-P8e_7dUYnF2-dkdhvub"
+  "-P8e_7dUYnF2-dkdhvub",
+  "-P8e_e3jJjY7-ZyYPLDx"
  ]
 }
