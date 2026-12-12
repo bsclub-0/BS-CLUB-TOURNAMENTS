@@ -5,11 +5,19 @@
  "ciTime": "2026-12-12T19:39",
  "ciOpen": true,
  "mode": "s",
- "players": [],
+ "players": [
+  {
+   "id": 16,
+   "n": "Zero",
+   "t": "#GCR08YVCH",
+   "c": false,
+   "m": null
+  }
+ ],
  "teams": [],
  "rounds": null,
  "trounds": null,
- "nid": 16,
+ "nid": 17,
  "seen": [
   "-P5ogy65wD4MBf-_JjK2",
   "-P5oh41X-M3J2smndPw1",
@@ -21,6 +29,7 @@
   "-P8e_24hE9DLfdApCOvX",
   "-P8e_4fz1ujSPTlH-Y6u",
   "-P8e_7dUYnF2-dkdhvub",
-  "-P8e_e3jJjY7-ZyYPLDx"
+  "-P8e_e3jJjY7-ZyYPLDx",
+  "-P8eliMiMQYV08BzNyqV"
  ]
 }
