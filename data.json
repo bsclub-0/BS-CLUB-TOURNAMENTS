@@ -13,14 +13,16 @@
    "n": "Alax",
    "t": "#Aaaa",
    "c": true,
-   "m": null
+   "m": null,
+   "dq": false
   },
   {
    "id": 36,
    "n": "Zero",
    "t": "#Sjsjnsjs",
    "c": true,
-   "m": null
+   "m": null,
+   "dq": false
   }
  ],
  "teams": [],
@@ -94,7 +96,9 @@
     "a": 35,
     "b": 36,
     "w": 0,
-    "maps": []
+    "maps": [],
+    "f": 0,
+    "wt": 1797159825293
    }
   ]
  ],
