@@ -14,48 +14,7 @@
    "m": null
   }
  ],
- "teams": [
-  {
-   "id": 24,
-   "n": "Zenix",
-   "t": "#Jdhsjsb",
-   "c": true,
-   "m": [
-    {
-     "n": "Zero",
-     "t": "Jdhsjsb"
-    },
-    {
-     "n": "Jwjwb",
-     "t": "Iejeje"
-    },
-    {
-     "n": "Phoenix",
-     "t": "Jshsjs"
-    }
-   ]
-  },
-  {
-   "id": 25,
-   "n": "Shjshs",
-   "t": "#Bshsbsb",
-   "c": true,
-   "m": [
-    {
-     "n": "Ishsieb",
-     "t": "Bshsbsb"
-    },
-    {
-     "n": "Hshsbsb",
-     "t": "Hshsbsb"
-    },
-    {
-     "n": "Iwjwj",
-     "t": "Dhehhe"
-    }
-   ]
-  }
- ],
+ "teams": [],
  "rounds": null,
  "trounds": null,
  "nid": 26,
