@@ -7,11 +7,26 @@
  "gap": 5,
  "ciOpen": true,
  "mode": "s",
- "players": [],
+ "players": [
+  {
+   "id": 37,
+   "n": "Alax",
+   "t": "#Aaaa",
+   "c": true,
+   "m": null
+  },
+  {
+   "id": 38,
+   "n": "Zero",
+   "t": "#Sjsjnsjs",
+   "c": true,
+   "m": null
+  }
+ ],
  "teams": [],
  "rounds": null,
  "trounds": null,
- "nid": 37,
+ "nid": 39,
  "seen": [
   "-P5ogy65wD4MBf-_JjK2",
   "-P5oh41X-M3J2smndPw1",
@@ -44,7 +59,9 @@
   "-P8iyie8e-nu7GkfcvNG",
   "-P8iz0USo2lje0N50NPA",
   "-P8j1c8gcvTZRdzqjjOL",
-  "-P8j1c9J2PTgn23YPAJO"
+  "-P8j1c9J2PTgn23YPAJO",
+  "-P8jLQ4NHjk451ls-Ne0",
+  "-P8jLcknjwjVz3oSCRzC"
  ],
  "pool": {
   "Bounty": {
