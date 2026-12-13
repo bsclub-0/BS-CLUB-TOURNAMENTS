@@ -19,14 +19,21 @@
    "id": 33,
    "n": "Alax",
    "t": "#Drertfy",
-   "c": false,
+   "c": true,
+   "m": null
+  },
+  {
+   "id": 34,
+   "n": "Alax",
+   "t": "#Ddtss",
+   "c": true,
    "m": null
   }
  ],
  "teams": [],
  "rounds": null,
  "trounds": null,
- "nid": 34,
+ "nid": 35,
  "seen": [
   "-P5ogy65wD4MBf-_JjK2",
   "-P5oh41X-M3J2smndPw1",
@@ -56,7 +63,8 @@
   "-P8iB9pu2W_nwyInoRGD",
   "-P8iV5MmCArJfQxmLcgn",
   "-P8iVJpT9_pFAe4Eu_Jk",
-  "-P8iyie8e-nu7GkfcvNG"
+  "-P8iyie8e-nu7GkfcvNG",
+  "-P8iz0USo2lje0N50NPA"
  ],
  "pool": {
   "Bounty": {
@@ -85,9 +93,19 @@
   }
  },
  "bo": 3,
- "ko": null,
+ "ko": [
+  [
+   {
+    "a": 33,
+    "b": 34,
+    "w": 0,
+    "maps": []
+   }
+  ]
+ ],
  "rules": "",
  "ciTimeIso": "2026-12-12T14:09:00.000Z",
  "startIso": "2026-12-12T16:09:00.000Z",
- "vapid": "BFROEnpU9xRxIiaqAw5lzFQFJZYyeHav6SDLzZq-v7g77fii2rbK8DD34YFSTWukfQ4CDKCWE5U0SWPla3y9hGc"
+ "vapid": "BFROEnpU9xRxIiaqAw5lzFQFJZYyeHav6SDLzZq-v7g77fii2rbK8DD34YFSTWukfQ4CDKCWE5U0SWPla3y9hGc",
+ "tid": 1797158409820
 }
