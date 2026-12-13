@@ -14,10 +14,91 @@
    "m": null
   }
  ],
- "teams": [],
+ "teams": [
+  {
+   "id": 20,
+   "n": "Zbhshsh",
+   "t": "#Bshsbsb",
+   "c": false,
+   "m": [
+    {
+     "n": "Bshsjsj",
+     "t": "Bshsbsb"
+    },
+    {
+     "n": "Hehsheh",
+     "t": "Hshsbsb"
+    },
+    {
+     "n": "Shehejj",
+     "t": "Dhjssj"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "n": "Shdjshsb",
+   "t": "#Urirj",
+   "c": false,
+   "m": [
+    {
+     "n": "Hejwje",
+     "t": "Urirj"
+    },
+    {
+     "n": "Jsjsjeb",
+     "t": "Uddjjr"
+    },
+    {
+     "n": "Sujeje",
+     "t": "Ueejje"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "n": "Sjshsjwn",
+   "t": "#Dihejeen",
+   "c": false,
+   "m": [
+    {
+     "n": "Jsjsbejeb",
+     "t": "Dihejeen"
+    },
+    {
+     "n": "Susnnwn",
+     "t": "Udejj"
+    },
+    {
+     "n": "Wjjwj",
+     "t": "Jejsje"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "n": "Susksbsk",
+   "t": "#Jdbdj",
+   "c": false,
+   "m": [
+    {
+     "n": "Ieebke",
+     "t": "Jdbdj"
+    },
+    {
+     "n": "Jwebbr",
+     "t": "Djsnbe"
+    },
+    {
+     "n": "Jwbwb",
+     "t": "Jsbsjs"
+    }
+   ]
+  }
+ ],
  "rounds": null,
  "trounds": null,
- "nid": 20,
+ "nid": 24,
  "seen": [
   "-P5ogy65wD4MBf-_JjK2",
   "-P5oh41X-M3J2smndPw1",
@@ -33,7 +114,11 @@
   "-P8eliMiMQYV08BzNyqV",
   "-P8evte8H8exFa5CDpax",
   "-P8evwf13Kpar43lfPd2",
-  "-P8ew7UWAURrZobjZLD9"
+  "-P8ew7UWAURrZobjZLD9",
+  "-P8i4ZSZopfALkGQ7jG1",
+  "-P8i4atXTKxGjQLL7SRR",
+  "-P8i4dIHCnQ2iDO_6A57",
+  "-P8i4fWhnDBYxSGMi1Ve"
  ],
  "pool": {
   "Bounty": {
@@ -60,5 +145,7 @@
    "on": true,
    "maps": []
   }
- }
+ },
+ "bo": 3,
+ "ko": null
 }
