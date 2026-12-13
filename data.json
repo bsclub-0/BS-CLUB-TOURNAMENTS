@@ -19,7 +19,7 @@
    "id": 20,
    "n": "Zbhshsh",
    "t": "#Bshsbsb",
-   "c": false,
+   "c": true,
    "m": [
     {
      "n": "Bshsjsj",
@@ -39,7 +39,7 @@
    "id": 21,
    "n": "Shdjshsb",
    "t": "#Urirj",
-   "c": false,
+   "c": true,
    "m": [
     {
      "n": "Hejwje",
@@ -59,7 +59,7 @@
    "id": 22,
    "n": "Sjshsjwn",
    "t": "#Dihejeen",
-   "c": false,
+   "c": true,
    "m": [
     {
      "n": "Jsjsbejeb",
@@ -79,7 +79,7 @@
    "id": 23,
    "n": "Susksbsk",
    "t": "#Jdbdj",
-   "c": false,
+   "c": true,
    "m": [
     {
      "n": "Ieebke",
@@ -123,29 +123,70 @@
  "pool": {
   "Bounty": {
    "on": true,
-   "maps": []
+   "maps": [
+    "Alchemy",
+    "Don't turn around"
+   ]
   },
   "Brawl Ball": {
    "on": true,
-   "maps": []
+   "maps": [
+    "Center Stage",
+    "Flute Chutes"
+   ]
   },
   "Gem Grab": {
    "on": true,
-   "maps": []
+   "maps": [
+    "Bottom Two",
+    "Crystal Arcade"
+   ]
   },
   "Heist": {
    "on": true,
-   "maps": []
+   "maps": [
+    "GG 2.0",
+    "Hot Tubs"
+   ]
   },
   "Hot Zone": {
    "on": true,
-   "maps": []
+   "maps": [
+    "Dueling Beetles",
+    "In the Liminal"
+   ]
   },
   "Knockout": {
    "on": true,
-   "maps": []
+   "maps": [
+    "Call of the Water",
+    "Belle's Rock"
+   ]
   }
  },
  "bo": 3,
- "ko": null
+ "ko": [
+  [
+   {
+    "a": 21,
+    "b": 22,
+    "w": 0,
+    "maps": []
+   },
+   {
+    "a": 23,
+    "b": 20,
+    "w": 0,
+    "maps": []
+   }
+  ],
+  [
+   {
+    "a": 0,
+    "b": 0,
+    "w": 0,
+    "maps": []
+   }
+  ]
+ ]
 }
