@@ -14,10 +14,71 @@
    "m": null
   }
  ],
- "teams": [],
+ "teams": [
+  {
+   "id": 26,
+   "n": "Shjshs",
+   "t": "#Bshsbsb",
+   "c": true,
+   "m": [
+    {
+     "n": "Ishsieb",
+     "t": "Bshsbsb"
+    },
+    {
+     "n": "Hshsbsb",
+     "t": "Hshsbsb"
+    },
+    {
+     "n": "Iwjwj",
+     "t": "Hshsbsbb"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "n": "Zenix",
+   "t": "#Jdhsjsb",
+   "c": true,
+   "m": [
+    {
+     "n": "Zero",
+     "t": "Jdhsjsb"
+    },
+    {
+     "n": "Jwjwb",
+     "t": "Iejeje"
+    },
+    {
+     "n": "Phoenix",
+     "t": "Dhjssj"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "n": "Shjshs",
+   "t": "#Dbsjsn",
+   "c": true,
+   "m": [
+    {
+     "n": "Ishsieb",
+     "t": "Dbsjsn"
+    },
+    {
+     "n": "Hshsbsb",
+     "t": "Djhshs"
+    },
+    {
+     "n": "Iwjwj",
+     "t": "Jshsjs"
+    }
+   ]
+  }
+ ],
  "rounds": null,
  "trounds": null,
- "nid": 26,
+ "nid": 29,
  "seen": [
   "-P5ogy65wD4MBf-_JjK2",
   "-P5oh41X-M3J2smndPw1",
@@ -39,7 +100,10 @@
   "-P8i4dIHCnQ2iDO_6A57",
   "-P8i4fWhnDBYxSGMi1Ve",
   "-P8i9EnJS2bBN-dckuzc",
-  "-P8i9Qvp8bWmB0mBJw-c"
+  "-P8i9Qvp8bWmB0mBJw-c",
+  "-P8i9tspsrOB3ZWJO8Bv",
+  "-P8i9wy_PG1bRgKiYSDW",
+  "-P8iA-1mvYczJQjC1O1J"
  ],
  "pool": {
   "Bounty": {
@@ -68,5 +132,28 @@
   }
  },
  "bo": 3,
- "ko": null
+ "ko": [
+  [
+   {
+    "a": 27,
+    "b": 0,
+    "w": 27,
+    "maps": []
+   },
+   {
+    "a": 28,
+    "b": 26,
+    "w": 0,
+    "maps": []
+   }
+  ],
+  [
+   {
+    "a": 27,
+    "b": 0,
+    "w": 0,
+    "maps": []
+   }
+  ]
+ ]
 }
