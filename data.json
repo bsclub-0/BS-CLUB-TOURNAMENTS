@@ -88,10 +88,19 @@
   }
  },
  "bo": 3,
- "ko": null,
+ "ko": [
+  [
+   {
+    "a": 35,
+    "b": 36,
+    "w": 0,
+    "maps": []
+   }
+  ]
+ ],
  "rules": "",
  "ciTimeIso": "2026-12-12T14:09:00.000Z",
  "startIso": "2026-12-12T16:09:00.000Z",
  "vapid": "BFROEnpU9xRxIiaqAw5lzFQFJZYyeHav6SDLzZq-v7g77fii2rbK8DD34YFSTWukfQ4CDKCWE5U0SWPla3y9hGc",
- "tid": 1797158432205
+ "tid": 1797159305386
 }
