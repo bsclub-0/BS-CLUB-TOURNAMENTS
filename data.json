@@ -67,27 +67,39 @@
  "pool": {
   "Bounty": {
    "on": true,
-   "maps": []
+   "maps": [
+    "Don't turn around"
+   ]
   },
   "Brawl Ball": {
    "on": true,
-   "maps": []
+   "maps": [
+    "Beach Ball"
+   ]
   },
   "Gem Grab": {
    "on": true,
-   "maps": []
+   "maps": [
+    "Crystal Arcade"
+   ]
   },
   "Heist": {
    "on": true,
-   "maps": []
+   "maps": [
+    "Eating Good!"
+   ]
   },
   "Hot Zone": {
    "on": true,
-   "maps": []
+   "maps": [
+    "Ticket to Die"
+   ]
   },
   "Knockout": {
    "on": true,
-   "maps": []
+   "maps": [
+    "A Ballad About Minced Cutlets"
+   ]
   }
  },
  "bo": 3,
