@@ -3,6 +3,8 @@
  "prize": "Brawl Pass",
  "start": "2026-12-12T21:39",
  "ciTime": "2026-12-12T19:39",
+ "matchTime": "",
+ "gap": 30,
  "ciOpen": true,
  "mode": "s",
  "players": [
@@ -12,12 +14,19 @@
    "t": "#GCR08YVCH",
    "c": false,
    "m": null
+  },
+  {
+   "id": 33,
+   "n": "Alax",
+   "t": "#Drertfy",
+   "c": false,
+   "m": null
   }
  ],
  "teams": [],
  "rounds": null,
  "trounds": null,
- "nid": 33,
+ "nid": 34,
  "seen": [
   "-P5ogy65wD4MBf-_JjK2",
   "-P5oh41X-M3J2smndPw1",
@@ -46,7 +55,8 @@
   "-P8iB4PmMRGoJrlrAdfY",
   "-P8iB9pu2W_nwyInoRGD",
   "-P8iV5MmCArJfQxmLcgn",
-  "-P8iVJpT9_pFAe4Eu_Jk"
+  "-P8iVJpT9_pFAe4Eu_Jk",
+  "-P8iyie8e-nu7GkfcvNG"
  ],
  "pool": {
   "Bounty": {
@@ -75,5 +85,9 @@
   }
  },
  "bo": 3,
- "ko": null
+ "ko": null,
+ "rules": "",
+ "ciTimeIso": "2026-12-12T14:09:00.000Z",
+ "startIso": "2026-12-12T16:09:00.000Z",
+ "vapid": "BFROEnpU9xRxIiaqAw5lzFQFJZYyeHav6SDLzZq-v7g77fii2rbK8DD34YFSTWukfQ4CDKCWE5U0SWPla3y9hGc"
 }
