@@ -171,13 +171,21 @@
     "a": 21,
     "b": 22,
     "w": 0,
-    "maps": []
+    "maps": [
+     "Brawl Ball: Flute Chutes",
+     "Gem Grab: Bottom Two",
+     "Knockout: Belle's Rock"
+    ]
    },
    {
     "a": 23,
     "b": 20,
     "w": 0,
-    "maps": []
+    "maps": [
+     "Bounty: Alchemy",
+     "Knockout: Belle's Rock",
+     "Hot Zone: Dueling Beetles"
+    ]
    }
   ],
   [
