@@ -14,88 +14,7 @@
    "m": null
   }
  ],
- "teams": [
-  {
-   "id": 20,
-   "n": "Zbhshsh",
-   "t": "#Bshsbsb",
-   "c": true,
-   "m": [
-    {
-     "n": "Bshsjsj",
-     "t": "Bshsbsb"
-    },
-    {
-     "n": "Hehsheh",
-     "t": "Hshsbsb"
-    },
-    {
-     "n": "Shehejj",
-     "t": "Dhjssj"
-    }
-   ]
-  },
-  {
-   "id": 21,
-   "n": "Shdjshsb",
-   "t": "#Urirj",
-   "c": true,
-   "m": [
-    {
-     "n": "Hejwje",
-     "t": "Urirj"
-    },
-    {
-     "n": "Jsjsjeb",
-     "t": "Uddjjr"
-    },
-    {
-     "n": "Sujeje",
-     "t": "Ueejje"
-    }
-   ]
-  },
-  {
-   "id": 22,
-   "n": "Sjshsjwn",
-   "t": "#Dihejeen",
-   "c": true,
-   "m": [
-    {
-     "n": "Jsjsbejeb",
-     "t": "Dihejeen"
-    },
-    {
-     "n": "Susnnwn",
-     "t": "Udejj"
-    },
-    {
-     "n": "Wjjwj",
-     "t": "Jejsje"
-    }
-   ]
-  },
-  {
-   "id": 23,
-   "n": "Susksbsk",
-   "t": "#Jdbdj",
-   "c": true,
-   "m": [
-    {
-     "n": "Ieebke",
-     "t": "Jdbdj"
-    },
-    {
-     "n": "Jwebbr",
-     "t": "Djsnbe"
-    },
-    {
-     "n": "Jwbwb",
-     "t": "Jsbsjs"
-    }
-   ]
-  }
- ],
+ "teams": [],
  "rounds": null,
  "trounds": null,
  "nid": 24,
@@ -123,78 +42,29 @@
  "pool": {
   "Bounty": {
    "on": true,
-   "maps": [
-    "Alchemy",
-    "Don't turn around"
-   ]
+   "maps": []
   },
   "Brawl Ball": {
    "on": true,
-   "maps": [
-    "Center Stage",
-    "Flute Chutes"
-   ]
+   "maps": []
   },
   "Gem Grab": {
    "on": true,
-   "maps": [
-    "Bottom Two",
-    "Crystal Arcade"
-   ]
+   "maps": []
   },
   "Heist": {
    "on": true,
-   "maps": [
-    "GG 2.0",
-    "Hot Tubs"
-   ]
+   "maps": []
   },
   "Hot Zone": {
    "on": true,
-   "maps": [
-    "Dueling Beetles",
-    "In the Liminal"
-   ]
+   "maps": []
   },
   "Knockout": {
    "on": true,
-   "maps": [
-    "Call of the Water",
-    "Belle's Rock"
-   ]
+   "maps": []
   }
  },
  "bo": 3,
- "ko": [
-  [
-   {
-    "a": 21,
-    "b": 22,
-    "w": 0,
-    "maps": [
-     "Brawl Ball: Flute Chutes",
-     "Gem Grab: Bottom Two",
-     "Knockout: Belle's Rock"
-    ]
-   },
-   {
-    "a": 23,
-    "b": 20,
-    "w": 0,
-    "maps": [
-     "Bounty: Alchemy",
-     "Knockout: Belle's Rock",
-     "Hot Zone: Dueling Beetles"
-    ]
-   }
-  ],
-  [
-   {
-    "a": 0,
-    "b": 0,
-    "w": 0,
-    "maps": []
-   }
-  ]
- ]
+ "ko": null
 }
