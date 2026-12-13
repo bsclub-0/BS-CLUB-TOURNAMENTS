@@ -1,6 +1,6 @@
 {
  "name": "Brawlstar TOURNAMENT ",
- "prize": "Brawl Pass",
+ "prize": "10x skin",
  "start": "2026-12-12T21:39",
  "ciTime": "2026-12-12T19:39",
  "matchTime": "",
@@ -98,8 +98,10 @@
    {
     "a": 33,
     "b": 34,
-    "w": 0,
-    "maps": []
+    "w": 33,
+    "maps": [],
+    "wt": 1797158502187,
+    "f": 0
    }
   ]
  ],
