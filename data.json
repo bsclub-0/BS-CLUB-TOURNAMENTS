@@ -7,29 +7,7 @@
  "gap": 30,
  "ciOpen": true,
  "mode": "s",
- "players": [
-  {
-   "id": 16,
-   "n": "Zero",
-   "t": "#GCR08YVCH",
-   "c": false,
-   "m": null
-  },
-  {
-   "id": 33,
-   "n": "Alax",
-   "t": "#Drertfy",
-   "c": true,
-   "m": null
-  },
-  {
-   "id": 34,
-   "n": "Alax",
-   "t": "#Ddtss",
-   "c": true,
-   "m": null
-  }
- ],
+ "players": [],
  "teams": [],
  "rounds": null,
  "trounds": null,
