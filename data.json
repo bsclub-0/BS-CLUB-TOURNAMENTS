@@ -14,68 +14,7 @@
    "m": null
   }
  ],
- "teams": [
-  {
-   "id": 26,
-   "n": "Shjshs",
-   "t": "#Bshsbsb",
-   "c": true,
-   "m": [
-    {
-     "n": "Ishsieb",
-     "t": "Bshsbsb"
-    },
-    {
-     "n": "Hshsbsb",
-     "t": "Hshsbsb"
-    },
-    {
-     "n": "Iwjwj",
-     "t": "Hshsbsbb"
-    }
-   ]
-  },
-  {
-   "id": 27,
-   "n": "Zenix",
-   "t": "#Jdhsjsb",
-   "c": true,
-   "m": [
-    {
-     "n": "Zero",
-     "t": "Jdhsjsb"
-    },
-    {
-     "n": "Jwjwb",
-     "t": "Iejeje"
-    },
-    {
-     "n": "Phoenix",
-     "t": "Dhjssj"
-    }
-   ]
-  },
-  {
-   "id": 28,
-   "n": "Shjshs",
-   "t": "#Dbsjsn",
-   "c": true,
-   "m": [
-    {
-     "n": "Ishsieb",
-     "t": "Dbsjsn"
-    },
-    {
-     "n": "Hshsbsb",
-     "t": "Djhshs"
-    },
-    {
-     "n": "Iwjwj",
-     "t": "Jshsjs"
-    }
-   ]
-  }
- ],
+ "teams": [],
  "rounds": null,
  "trounds": null,
  "nid": 29,
@@ -132,28 +71,5 @@
   }
  },
  "bo": 3,
- "ko": [
-  [
-   {
-    "a": 27,
-    "b": 0,
-    "w": 27,
-    "maps": []
-   },
-   {
-    "a": 28,
-    "b": 26,
-    "w": 0,
-    "maps": []
-   }
-  ],
-  [
-   {
-    "a": 27,
-    "b": 0,
-    "w": 0,
-    "maps": []
-   }
-  ]
- ]
+ "ko": null
 }
