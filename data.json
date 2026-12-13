@@ -1,9 +1,9 @@
 {
  "name": "Brawlstar TOURNAMENT ",
  "prize": "10x skin",
- "start": "2026-12-13T17:55",
- "ciTime": "2026-12-13T17:55",
- "matchTime": "2026-12-13T17:55",
+ "start": "2026-12-13T17:59",
+ "ciTime": "2026-12-13T17:59",
+ "matchTime": "2026-12-13T17:59",
  "gap": 5,
  "ciOpen": true,
  "mode": "s",
@@ -14,7 +14,7 @@
    "t": "#Aaaa",
    "c": true,
    "m": null,
-   "dq": true
+   "dq": false
   },
   {
    "id": 38,
@@ -108,17 +108,19 @@
    {
     "a": 38,
     "b": 37,
-    "w": 38,
-    "maps": [],
-    "f": 1,
-    "wt": 1797164727492
+    "w": 0,
+    "maps": [
+     "Heist: Eating Good!",
+     "Brawl Ball: Beach Ball",
+     "Bounty: Don't turn around"
+    ]
    }
   ]
  ],
  "rules": "",
- "ciTimeIso": "2026-12-13T12:25:00.000Z",
- "startIso": "2026-12-13T12:25:00.000Z",
+ "ciTimeIso": "2026-12-13T12:29:00.000Z",
+ "startIso": "2026-12-13T12:29:00.000Z",
  "vapid": "BFROEnpU9xRxIiaqAw5lzFQFJZYyeHav6SDLzZq-v7g77fii2rbK8DD34YFSTWukfQ4CDKCWE5U0SWPla3y9hGc",
- "tid": 1797164539602,
- "matchTimeIso": "2026-12-13T12:25:00.000Z"
+ "tid": 1797164858432,
+ "matchTimeIso": "2026-12-13T12:29:00.000Z"
 }
