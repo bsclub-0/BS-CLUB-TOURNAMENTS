@@ -1,8 +1,8 @@
 {
  "name": "Brawlstar TOURNAMENT ",
  "prize": "10x skin",
- "start": "2026-12-12T16:26",
- "ciTime": "2026-12-12T16:27",
+ "start": "2026-12-12T16:29",
+ "ciTime": "2026-12-12T16:29",
  "matchTime": "2026-12-13T16:29",
  "gap": 5,
  "ciOpen": true,
@@ -99,8 +99,8 @@
   ]
  ],
  "rules": "",
- "ciTimeIso": "2026-12-12T10:57:00.000Z",
- "startIso": "2026-12-12T10:56:00.000Z",
+ "ciTimeIso": "2026-12-12T10:59:00.000Z",
+ "startIso": "2026-12-12T10:59:00.000Z",
  "vapid": "BFROEnpU9xRxIiaqAw5lzFQFJZYyeHav6SDLzZq-v7g77fii2rbK8DD34YFSTWukfQ4CDKCWE5U0SWPla3y9hGc",
  "tid": 1797159305386,
  "matchTimeIso": "2026-12-13T10:59:00.000Z"
