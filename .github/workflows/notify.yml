@@ -1,22 +1,20 @@
-name: notify
+name: Notify
 on:
   schedule:
     - cron: '*/5 * * * *'
-  push:
-    paths: ['data.json']
   workflow_dispatch:
 concurrency:
   group: notify
   cancel-in-progress: false
 jobs:
-  send:
+  notify:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: npm install --no-save web-push
+      - run: npm install web-push
       - run: node notify.js
         env:
           VAPID_PRIVATE: ${{ secrets.VAPID_PRIVATE }}
